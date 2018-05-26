@@ -2,4 +2,4 @@
 
 推薦書籍：
 
-* [Modernizing Legacy Code With PHP]()
+* [Modernizing Legacy Code With PHP](https://github.com/WadeHuang1993/Refactoring-PHP/wiki/Modernizing-Legacy-Code-With-PHP)
